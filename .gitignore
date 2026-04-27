@@ -1,0 +1,13 @@
+# ---- Frontend (Next.js) ----
+node_modules/
+.next/
+.env.local
+
+# ---- Backend (Python/FastAPI) ----
+venv/
+__pycache__/
+
+# ---- Shared Secrets & OS Files ----
+.env
+.DS_Store
+
